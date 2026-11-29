@@ -1,0 +1,393 @@
+Product ID;Product Name;Category;Sub-Category;Brand;Unit Cost;List Price
+FUR-BC-12800;Ridgeway Cube Storage Unit - 4-Cube;Furniture;Bookcases;Ridgeway;$32,41;$61,99
+FUR-BC-28777;Birchwood Bookcase - Wide 6-Shelf;Furniture;Bookcases;Birchwood;$174,54;$309,99
+FUR-BC-29689;Birchwood Cube Storage Unit - 4-Cube;Furniture;Bookcases;Birchwood;$40,25;$72,95
+FUR-BC-32133;Birchwood Ladder Bookshelf - 5-Tier;Furniture;Bookcases;Birchwood;$131,99;$219,99
+FUR-BC-41665;Summit Works Bookcase - 5-Shelf;Furniture;Bookcases;Summit Works;$99,25;$162,95
+FUR-BC-44031;Ridgeway Bookcase - Corner 5-Shelf;Furniture;Bookcases;Ridgeway;$135,42;$224,99
+FUR-BC-62422;Summit Works Bookcase - 4-Shelf;Furniture;Bookcases;Summit Works;$81,19;$139,99
+FUR-BC-63607;Birchwood Cube Storage Unit - 6-Cube;Furniture;Bookcases;Birchwood;$58,16;$100,99
+FUR-BC-65211;Keystone Ladder Bookshelf - 4-Tier;Furniture;Bookcases;Keystone;$49,64;$89,99
+FUR-BC-73078;Ridgeway Ladder Bookshelf - 4-Tier;Furniture;Bookcases;Ridgeway;$61,82;$111,00
+FUR-BC-80858;Summit Works Cube Storage Unit - 6-Cube;Furniture;Bookcases;Summit Works;$47,24;$88,49
+FUR-BC-91045;Birchwood Bookcase - 3-Shelf;Furniture;Bookcases;Birchwood;$55,03;$84,49
+FUR-CH-13192;Summit Works Conference Chair - Leather;Furniture;Chairs;Summit Works;$123,50;$229,99
+FUR-CH-13642;Cedarline Guest Chair - Padded;Furniture;Chairs;Cedarline;$65,58;$108,99
+FUR-CH-19123;Oakmont Guest Chair - Stackable;Furniture;Chairs;Oakmont;$37,38;$70,49
+FUR-CH-25767;Harlow Guest Chair - Padded;Furniture;Chairs;Harlow;$48,31;$86,99
+FUR-CH-28166;Harlow Executive Chair - Leather High-Back;Furniture;Chairs;Harlow;$270,09;$429,99
+FUR-CH-29661;Ridgeway Guest Chair - Sled Base;Furniture;Chairs;Ridgeway;$85,92;$154,49
+FUR-CH-36429;Cedarline Drafting Stool - Adjustable;Furniture;Chairs;Cedarline;$56,98;$93,00
+FUR-CH-38436;Birchwood Task Chair - High-Back;Furniture;Chairs;Birchwood;$192,63;$299,99
+FUR-CH-44974;Cedarline Drafting Stool - Tall Mesh;Furniture;Chairs;Cedarline;$109,04;$191,99
+FUR-CH-45031;Northfield Guest Chair - Sled Base;Furniture;Chairs;Northfield;$87,96;$141,49
+FUR-CH-45194;Birchwood Conference Chair - Fabric;Furniture;Chairs;Birchwood;$76,07;$131,00
+FUR-CH-50301;Northfield Guest Chair - Padded;Furniture;Chairs;Northfield;$56,47;$99,49
+FUR-CH-51538;Ridgeway Guest Chair - Stackable;Furniture;Chairs;Ridgeway;$44,13;$72,99
+FUR-CH-53642;Ridgeway Conference Chair - Fabric;Furniture;Chairs;Ridgeway;$78,24;$140,99
+FUR-CH-55035;Keystone Guest Chair - Padded;Furniture;Chairs;Keystone;$58,52;$106,99
+FUR-CH-56641;Northfield Executive Chair - Bonded Leather;Furniture;Chairs;Northfield;$118,88;$214,99
+FUR-CH-57858;Keystone Guest Chair - Sled Base;Furniture;Chairs;Keystone;$129,80;$209,99
+FUR-CH-67101;Cedarline Guest Chair - Stackable;Furniture;Chairs;Cedarline;$33,34;$55,99
+FUR-CH-72654;Cedarline Conference Chair - Fabric;Furniture;Chairs;Cedarline;$102,81;$160,99
+FUR-CH-75940;Keystone Task Chair - High-Back;Furniture;Chairs;Keystone;$175,79;$314,99
+FUR-CH-76013;Oakmont Conference Chair - Fabric;Furniture;Chairs;Oakmont;$88,69;$156,99
+FUR-CH-83118;Harlow Task Chair - Ergonomic;Furniture;Chairs;Harlow;$82,70;$158,49
+FUR-CH-88992;Cedarline Executive Chair - Leather High-Back;Furniture;Chairs;Cedarline;$164,81;$289,99
+FUR-CH-90212;Summit Works Guest Chair - Sled Base;Furniture;Chairs;Summit Works;$84,31;$150,99
+FUR-CH-93241;Harlow Conference Chair - Leather;Furniture;Chairs;Harlow;$176,27;$314,99
+FUR-CH-94734;Oakmont Executive Chair - Bonded Leather;Furniture;Chairs;Oakmont;$113,06;$184,99
+FUR-CH-94758;Birchwood Drafting Stool - Tall Mesh;Furniture;Chairs;Birchwood;$108,51;$176,95
+FUR-CH-97609;Cedarline Task Chair - Mesh Back;Furniture;Chairs;Cedarline;$76,24;$131,95
+FUR-FN-15813;Oakmont Picture Frame - 11x14 Set of 3;Furniture;Furnishings;Oakmont;$14,07;$25,95
+FUR-FN-17045;Oakmont Desk Lamp - LED Wireless Charging;Furniture;Furnishings;Oakmont;$50,04;$87,99
+FUR-FN-17508;Birchwood Picture Frame - 5x7;Furniture;Furnishings;Birchwood;$4,17;$7,79
+FUR-FN-18327;Birchwood Picture Frame - 11x14 Set of 3;Furniture;Furnishings;Birchwood;$17,89;$34,99
+FUR-FN-19070;Ridgeway Waste Basket - Steel 12 gal;Furniture;Furnishings;Ridgeway;$37,79;$62,95
+FUR-FN-19864;Ridgeway Desktop Organizer - Bamboo;Furniture;Furnishings;Ridgeway;$17,15;$32,99
+FUR-FN-20015;Harlow Desktop Organizer - Bamboo;Furniture;Furnishings;Harlow;$13,51;$21,99
+FUR-FN-23261;Northfield Waste Basket - Steel 12 gal;Furniture;Furnishings;Northfield;$37,09;$60,99
+FUR-FN-32488;Birchwood Desk Lamp - LED Basic;Furniture;Furnishings;Birchwood;$8,86;$14,99
+FUR-FN-36464;Ridgeway Waste Basket - Steel 4 gal;Furniture;Furnishings;Ridgeway;$8,68;$15,49
+FUR-FN-38075;Cedarline Picture Frame - 11x14 Set of 3;Furniture;Furnishings;Cedarline;$17,07;$33,99
+FUR-FN-38417;Keystone Plant Stand - Bamboo;Furniture;Furnishings;Keystone;$7,72;$15,29
+FUR-FN-42316;Summit Works Desktop Organizer - Walnut;Furniture;Furnishings;Summit Works;$33,12;$59,99
+FUR-FN-43448;Keystone Desk Lamp - LED Dimmable;Furniture;Furnishings;Keystone;$20,40;$39,99
+FUR-FN-48298;Ridgeway Coat Rack - Wall Mount;Furniture;Furnishings;Ridgeway;$53,32;$94,99
+FUR-FN-55301;Northfield Floor Mat - Standard;Furniture;Furnishings;Northfield;$11,91;$19,79
+FUR-FN-67848;Northfield Waste Basket - Steel 4 gal;Furniture;Furnishings;Northfield;$7,57;$12,99
+FUR-FN-67948;Oakmont Coat Rack - Standing;Furniture;Furnishings;Oakmont;$24,13;$39,99
+FUR-FN-69414;Harlow Coat Rack - Wall Mount;Furniture;Furnishings;Harlow;$35,29;$60,00
+FUR-FN-70784;Ridgeway Plant Stand - Metal;Furniture;Furnishings;Ridgeway;$37,38;$64,49
+FUR-FN-70945;Cedarline Coat Rack - Wall Mount;Furniture;Furnishings;Cedarline;$31,62;$60,99
+FUR-FN-73554;"Keystone Wall Clock - Silent 16""";Furniture;Furnishings;Keystone;$18,11;$34,49
+FUR-FN-79774;Northfield Desk Lamp - LED Basic;Furniture;Furnishings;Northfield;$10,15;$18,79
+FUR-FN-85958;Cedarline Waste Basket - Steel 12 gal;Furniture;Furnishings;Cedarline;$36,48;$69,99
+FUR-FN-93510;Keystone Desktop Organizer - Mesh;Furniture;Furnishings;Keystone;$8,06;$14,29
+FUR-FN-97023;"Northfield Wall Clock - 12""";Furniture;Furnishings;Northfield;$8,86;$16,79
+FUR-TB-13919;"Keystone Computer Desk - 48""";Furniture;Tables;Keystone;$187,75;$309,99
+FUR-TB-14480;"Cedarline Training Table - 72""";Furniture;Tables;Cedarline;$201,34;$364,99
+FUR-TB-20793;"Harlow Training Table - 60""";Furniture;Tables;Harlow;$135,90;$239,99
+FUR-TB-21664;Cedarline Conference Table - 10 ft;Furniture;Tables;Cedarline;$640,56;$1 164,99
+FUR-TB-26446;"Keystone Standing Desk - Dual-Motor 72""";Furniture;Tables;Keystone;$450,65;$759,99
+FUR-TB-29091;Ridgeway Folding Table - 6 ft;Furniture;Tables;Ridgeway;$43,74;$73,00
+FUR-TB-33545;"Summit Works Training Table - 72""";Furniture;Tables;Summit Works;$229,49;$369,99
+FUR-TB-40918;Northfield Folding Table - 4 ft;Furniture;Tables;Northfield;$44,32;$70,99
+FUR-TB-43728;Oakmont Conference Table - 10 ft;Furniture;Tables;Oakmont;$677,72;$1 249,99
+FUR-TB-61990;"Summit Works Standing Desk - Dual-Motor 72""";Furniture;Tables;Summit Works;$429,54;$699,99
+FUR-TB-63829;Cedarline Computer Desk - L-Shaped;Furniture;Tables;Cedarline;$307,74;$504,99
+FUR-TB-68657;"Harlow Training Table - 72""";Furniture;Tables;Harlow;$228,23;$419,99
+FUR-TB-68685;"Ridgeway Training Table - 60""";Furniture;Tables;Ridgeway;$147,06;$229,99
+FUR-TB-74563;"Harlow Computer Desk - 42""";Furniture;Tables;Harlow;$71,32;$126,49
+FUR-TB-77766;"Cedarline Standing Desk - Electric 60""";Furniture;Tables;Cedarline;$249,19;$474,99
+FUR-TB-81541;"Harlow Standing Desk - Dual-Motor 72""";Furniture;Tables;Harlow;$458,55;$704,99
+FUR-TB-82342;Keystone Folding Table - 6 ft;Furniture;Tables;Keystone;$64,57;$108,49
+FUR-TB-82741;Cedarline Folding Table - 8 ft;Furniture;Tables;Cedarline;$69,78;$117,00
+FUR-TB-84781;Northfield Folding Table - 8 ft;Furniture;Tables;Northfield;$84,31;$127,95
+FUR-TB-89484;"Keystone Training Table - 72""";Furniture;Tables;Keystone;$197,96;$349,99
+FUR-TB-95399;"Harlow Computer Desk - 48""";Furniture;Tables;Harlow;$115,94;$191,49
+FUR-TB-95592;"Cedarline Computer Desk - 42""";Furniture;Tables;Cedarline;$72,89;$114,95
+OFF-AP-13708;Metro Supply Mini Refrigerator - 1.7 cu ft;Office Supplies;Appliances;Metro Supply;$68,72;$106,49
+OFF-AP-16967;Harbor Mini Refrigerator - 1.7 cu ft;Office Supplies;Appliances;Harbor;$80,31;$113,00
+OFF-AP-24883;Harbor Space Heater - Oscillating Tower;Office Supplies;Appliances;Harbor;$51,33;$84,99
+OFF-AP-26413;Everpoint Air Purifier - Large Room;Office Supplies;Appliances;Everpoint;$130,56;$219,99
+OFF-AP-29389;Redwood Hand Vacuum - Corded;Office Supplies;Appliances;Redwood;$20,06;$31,95
+OFF-AP-38652;Everpoint Desk Fan - Personal;Office Supplies;Appliances;Everpoint;$18,14;$26,49
+OFF-AP-39677;Metro Supply Space Heater - Oscillating Tower;Office Supplies;Appliances;Metro Supply;$57,96;$100,99
+OFF-AP-59896;Metro Supply Hand Vacuum - Corded;Office Supplies;Appliances;Metro Supply;$26,70;$39,95
+OFF-AP-60825;Brightline Coffee Maker - Single-Serve;Office Supplies;Appliances;Brightline;$38,83;$65,99
+OFF-AP-62925;Everpoint Water Dispenser - Countertop;Office Supplies;Appliances;Everpoint;$99,81;$156,49
+OFF-AP-64655;Vantage Mini Refrigerator - 4.4 cu ft;Office Supplies;Appliances;Vantage;$170,38;$284,99
+OFF-AP-67921;Everpoint Hand Vacuum - Cordless;Office Supplies;Appliances;Everpoint;$47,42;$65,99
+OFF-AP-70495;Pinnacle Hand Vacuum - Corded;Office Supplies;Appliances;Pinnacle;$20,95;$36,00
+OFF-AP-71200;Everpoint Hand Vacuum - Corded;Office Supplies;Appliances;Everpoint;$18,25;$31,00
+OFF-AP-71430;Pioneer Coffee Maker - Single-Serve;Office Supplies;Appliances;Pioneer;$51,85;$78,99
+OFF-AP-80384;Everpoint Coffee Maker - 12-Cup;Office Supplies;Appliances;Everpoint;$31,54;$43,99
+OFF-AP-80388;Brightline Coffee Maker - Thermal Carafe;Office Supplies;Appliances;Brightline;$60,40;$102,49
+OFF-AP-81255;Vantage Hand Vacuum - Cordless;Office Supplies;Appliances;Vantage;$31,31;$56,49
+OFF-AP-84035;Redwood Paper Shredder - 12-Sheet Cross-Cut;Office Supplies;Appliances;Redwood;$72,43;$115,99
+OFF-AP-88369;Redwood Coffee Maker - 12-Cup;Office Supplies;Appliances;Redwood;$26,77;$45,99
+OFF-AP-88436;Pioneer Coffee Maker - Thermal Carafe;Office Supplies;Appliances;Pioneer;$91,36;$150,49
+OFF-AP-91621;Vantage Mini Refrigerator - 1.7 cu ft;Office Supplies;Appliances;Vantage;$75,05;$106,00
+OFF-AP-93874;Clearwater Water Dispenser - Bottom Load;Office Supplies;Appliances;Clearwater;$188,03;$294,99
+OFF-AP-95866;Vantage Desk Fan - Personal;Office Supplies;Appliances;Vantage;$17,86;$26,49
+OFF-AR-19558;Harbor Markers - Washable 20-Pack;Office Supplies;Art;Harbor;$5,97;$13,49
+OFF-AR-21560;Vantage Colored Pencils - 48 ct;Office Supplies;Art;Vantage;$10,58;$21,49
+OFF-AR-29653;Pioneer Permanent Markers - Fine 12-Pack;Office Supplies;Art;Pioneer;$4,23;$8,49
+OFF-AR-31732;Brightline Mechanical Pencils - 0.5 mm 24-Pack;Office Supplies;Art;Brightline;$3,84;$9,29
+OFF-AR-33724;Clearwater Colored Pencils - 48 ct;Office Supplies;Art;Clearwater;$10,44;$22,95
+OFF-AR-38553;Vantage Ballpoint Pens - Bold 24-Pack;Office Supplies;Art;Vantage;$6,73;$13,99
+OFF-AR-39553;Metro Supply Colored Pencils - 12 ct;Office Supplies;Art;Metro Supply;$1,70;$3,79
+OFF-AR-41794;Pinnacle Gel Pens - 12-Pack;Office Supplies;Art;Pinnacle;$2,96;$6,49
+OFF-AR-41885;Clearwater Gel Pens - 24-Pack;Office Supplies;Art;Clearwater;$8,67;$18,99
+OFF-AR-50420;Brightline Highlighters - 12-Pack Assorted;Office Supplies;Art;Brightline;$4,77;$9,99
+OFF-AR-50454;Pinnacle Permanent Markers - Chisel 12-Pack;Office Supplies;Art;Pinnacle;$9,60;$18,79
+OFF-AR-59467;Pinnacle Colored Pencils - 24 ct;Office Supplies;Art;Pinnacle;$4,14;$8,99
+OFF-AR-64204;Pinnacle Gel Pens - 24-Pack;Office Supplies;Art;Pinnacle;$6,72;$15,29
+OFF-AR-68978;Vantage Markers - Chisel Tip 8-Pack;Office Supplies;Art;Vantage;$7,46;$12,99
+OFF-AR-69794;Redwood Ballpoint Pens - Bold 24-Pack;Office Supplies;Art;Redwood;$6,82;$12,99
+OFF-AR-76117;Everpoint Markers - Washable 20-Pack;Office Supplies;Art;Everpoint;$6,87;$12,99
+OFF-AR-80703;Metro Supply Mechanical Pencils - 0.5 mm 24-Pack;Office Supplies;Art;Metro Supply;$3,72;$8,29
+OFF-AR-88440;Brightline Markers - Fine Tip 12-Pack;Office Supplies;Art;Brightline;$2,91;$6,49
+OFF-AR-97389;Redwood Mechanical Pencils - 0.5 mm 24-Pack;Office Supplies;Art;Redwood;$6,68;$14,99
+OFF-AR-98881;Metro Supply Colored Pencils - 48 ct;Office Supplies;Art;Metro Supply;$6,40;$14,79
+OFF-BI-11309;Harbor Binder Clips - Large 12 ct;Office Supplies;Binders;Harbor;$4,66;$7,99
+OFF-BI-12195;Harbor Report Cover - Prong 50 ct;Office Supplies;Binders;Harbor;$8,03;$16,49
+OFF-BI-12223;Clearwater Report Cover - Prong 50 ct;Office Supplies;Binders;Clearwater;$11,24;$25,99
+OFF-BI-12758;Redwood Binder Dividers - 5-Tab;Office Supplies;Binders;Redwood;$1,78;$2,99
+OFF-BI-14191;"Vantage Ring Binder - 1.5"" View";Office Supplies;Binders;Vantage;$4,28;$7,49
+OFF-BI-15571;Harbor Binder Dividers - Insertable 8-Tab;Office Supplies;Binders;Harbor;$4,50;$9,99
+OFF-BI-19120;Clearwater Report Cover - Clear Front 25 ct;Office Supplies;Binders;Clearwater;$4,23;$9,29
+OFF-BI-24244;Redwood Report Cover - Clear Front 25 ct;Office Supplies;Binders;Redwood;$5,91;$11,99
+OFF-BI-29639;Redwood Binder Dividers - Insertable 8-Tab;Office Supplies;Binders;Redwood;$4,57;$9,29
+OFF-BI-34327;Clearwater Hanging Folders - Letter 25 ct;Office Supplies;Binders;Clearwater;$7,19;$13,79
+OFF-BI-40136;"Vantage Ring Binder - 2"" Heavy-Duty D-Ring";Office Supplies;Binders;Vantage;$6,78;$11,99
+OFF-BI-42450;"Redwood Ring Binder - 1.5"" View";Office Supplies;Binders;Redwood;$2,10;$4,99
+OFF-BI-45696;Vantage Pocket Folders - Poly 10-Pack;Office Supplies;Binders;Vantage;$3,49;$6,49
+OFF-BI-51766;Pioneer Pocket Folders - Poly 25-Pack;Office Supplies;Binders;Pioneer;$7,67;$17,49
+OFF-BI-53082;Harbor Report Cover - Clear Front 25 ct;Office Supplies;Binders;Harbor;$6,18;$13,99
+OFF-BI-55758;Clearwater Hanging Folders - Legal 25 ct;Office Supplies;Binders;Clearwater;$15,68;$33,99
+OFF-BI-56619;Metro Supply Binder Clips - Medium 24 ct;Office Supplies;Binders;Metro Supply;$1,56;$3,29
+OFF-BI-60848;Vantage Binder Clips - Large 12 ct;Office Supplies;Binders;Vantage;$4,73;$8,49
+OFF-BI-62564;Clearwater Binder Dividers - 8-Tab;Office Supplies;Binders;Clearwater;$2,17;$4,29
+OFF-BI-63612;"Vantage Ring Binder - 3"" Heavy-Duty D-Ring";Office Supplies;Binders;Vantage;$8,77;$18,49
+OFF-BI-71789;Brightline Pocket Folders - Poly 10-Pack;Office Supplies;Binders;Brightline;$2,42;$5,29
+OFF-BI-78363;Metro Supply Report Cover - Prong 50 ct;Office Supplies;Binders;Metro Supply;$9,30;$17,79
+OFF-BI-80013;Harbor Binder Clips - Small 12 ct;Office Supplies;Binders;Harbor;$1,40;$2,99
+OFF-BI-82997;Harbor Binder Clips - Medium 24 ct;Office Supplies;Binders;Harbor;$2,44;$4,49
+OFF-BI-86651;Pioneer Report Cover - Prong 50 ct;Office Supplies;Binders;Pioneer;$13,45;$22,99
+OFF-BI-87527;"Harbor Ring Binder - 1.5"" View";Office Supplies;Binders;Harbor;$2,97;$4,99
+OFF-BI-92304;Clearwater Binder Clips - Large 12 ct;Office Supplies;Binders;Clearwater;$4,18;$7,49
+OFF-BI-93750;Vantage Hanging Folders - Legal 25 ct;Office Supplies;Binders;Vantage;$18,30;$33,49
+OFF-EN-13104;Redwood Clasp Envelopes - 9x12 100 ct;Office Supplies;Envelopes;Redwood;$8,47;$19,49
+OFF-EN-20430;Metro Supply Clasp Envelopes - 10x13 100 ct;Office Supplies;Envelopes;Metro Supply;$18,99;$31,99
+OFF-EN-38448;Pinnacle Clasp Envelopes - 9x12 100 ct;Office Supplies;Envelopes;Pinnacle;$12,15;$22,49
+OFF-EN-40757;Metro Supply Padded Mailers - #2 25 ct;Office Supplies;Envelopes;Metro Supply;$13,72;$25,99
+OFF-EN-45890;Brightline Clasp Envelopes - 9x12 100 ct;Office Supplies;Envelopes;Brightline;$9,98;$18,99
+OFF-EN-50127;Harbor Bubble Mailers - 8.5x12 50 ct;Office Supplies;Envelopes;Harbor;$14,99;$25,99
+OFF-EN-64847;Vantage Business Envelopes - #10 Self-Seal 500 ct;Office Supplies;Envelopes;Vantage;$9,95;$21,00
+OFF-EN-71333;Brightline Padded Mailers - #0 25 ct;Office Supplies;Envelopes;Brightline;$8,31;$14,99
+OFF-EN-73153;Everpoint Clasp Envelopes - 10x13 100 ct;Office Supplies;Envelopes;Everpoint;$17,88;$29,99
+OFF-EN-77599;Harbor Business Envelopes - #10 Window 500 ct;Office Supplies;Envelopes;Harbor;$15,13;$29,95
+OFF-EN-79907;Redwood Padded Mailers - #5 25 ct;Office Supplies;Envelopes;Redwood;$20,37;$34,99
+OFF-EN-87017;Clearwater Clasp Envelopes - 10x13 100 ct;Office Supplies;Envelopes;Clearwater;$19,90;$37,95
+OFF-EN-92638;Everpoint Catalog Envelopes - 10x13 100 ct;Office Supplies;Envelopes;Everpoint;$15,41;$25,99
+OFF-EN-96759;Pioneer Catalog Envelopes - 9x12 100 ct;Office Supplies;Envelopes;Pioneer;$6,73;$15,49
+OFF-LB-12987;Brightline Name Badge Labels - 100 ct;Office Supplies;Labels;Brightline;$2,16;$4,49
+OFF-LB-15728;Pinnacle Shipping Labels - Full Sheet 100 ct;Office Supplies;Labels;Pinnacle;$10,51;$23,95
+OFF-LB-27588;Everpoint Label Maker Tape - Black on Yellow;Office Supplies;Labels;Everpoint;$8,48;$18,29
+OFF-LB-34727;Pioneer Shipping Labels - Full Sheet 100 ct;Office Supplies;Labels;Pioneer;$6,95;$16,29
+OFF-LB-37025;Pioneer Shipping Labels - Half Sheet 200 ct;Office Supplies;Labels;Pioneer;$5,50;$11,79
+OFF-LB-40897;Pinnacle Address Labels - Inkjet 1500 ct;Office Supplies;Labels;Pinnacle;$12,16;$21,00
+OFF-LB-43506;Pinnacle File Folder Labels - White 1500 ct;Office Supplies;Labels;Pinnacle;$3,52;$8,29
+OFF-LB-44793;Redwood Shipping Labels - Half Sheet 200 ct;Office Supplies;Labels;Redwood;$4,87;$11,49
+OFF-LB-47403;Metro Supply File Folder Labels - Assorted 750 ct;Office Supplies;Labels;Metro Supply;$6,93;$14,99
+OFF-LB-52925;Metro Supply Address Labels - Laser 3000 ct;Office Supplies;Labels;Metro Supply;$16,00;$36,95
+OFF-LB-54316;Pinnacle Name Badge Labels - 100 ct;Office Supplies;Labels;Pinnacle;$2,70;$5,99
+OFF-LB-65041;Brightline Address Labels - Laser 3000 ct;Office Supplies;Labels;Brightline;$13,87;$25,49
+OFF-LB-67001;Metro Supply Address Labels - Laser 750 ct;Office Supplies;Labels;Metro Supply;$3,48;$8,49
+OFF-LB-67736;Vantage Address Labels - Inkjet 1500 ct;Office Supplies;Labels;Vantage;$6,28;$13,99
+OFF-LB-77474;Redwood Address Labels - Inkjet 1500 ct;Office Supplies;Labels;Redwood;$8,68;$14,99
+OFF-LB-88682;Redwood Address Labels - Laser 3000 ct;Office Supplies;Labels;Redwood;$18,79;$36,95
+OFF-LB-89034;Brightline Name Badge Labels - 400 ct;Office Supplies;Labels;Brightline;$8,70;$15,99
+OFF-LB-96694;Brightline File Folder Labels - Assorted 750 ct;Office Supplies;Labels;Brightline;$6,16;$10,79
+OFF-PA-12540;Redwood Cardstock - 110 lb 100 ct;Office Supplies;Paper;Redwood;$13,01;$24,99
+OFF-PA-15047;Brightline Photo Paper - Matte 100 ct;Office Supplies;Paper;Brightline;$9,53;$18,49
+OFF-PA-17331;Redwood Legal Pad - Yellow 12-Pack;Office Supplies;Paper;Redwood;$3,27;$7,29
+OFF-PA-23534;Metro Supply Spiral Notebook - 5-Subject;Office Supplies;Paper;Metro Supply;$5,49;$10,99
+OFF-PA-27247;Everpoint Spiral Notebook - 5-Subject;Office Supplies;Paper;Everpoint;$6,49;$10,99
+OFF-PA-28572;Harbor Photo Paper - Matte 100 ct;Office Supplies;Paper;Harbor;$12,94;$30,00
+OFF-PA-31112;Pioneer Composition Book - 4-Pack;Office Supplies;Paper;Pioneer;$5,64;$12,79
+OFF-PA-35761;Pinnacle Spiral Notebook - 1-Subject;Office Supplies;Paper;Pinnacle;$2,06;$3,99
+OFF-PA-36859;Harbor Index Cards - 4x6 300 ct;Office Supplies;Paper;Harbor;$6,25;$13,79
+OFF-PA-45411;Vantage Copy Paper - 20 lb Ream;Office Supplies;Paper;Vantage;$3,80;$6,99
+OFF-PA-46126;Everpoint Spiral Notebook - 1-Subject;Office Supplies;Paper;Everpoint;$1,44;$2,79
+OFF-PA-46531;Redwood Photo Paper - Matte 100 ct;Office Supplies;Paper;Redwood;$11,17;$19,49
+OFF-PA-50313;Pioneer Spiral Notebook - 5-Subject;Office Supplies;Paper;Pioneer;$4,64;$9,49
+OFF-PA-52180;Brightline Index Cards - 4x6 300 ct;Office Supplies;Paper;Brightline;$4,24;$9,49
+OFF-PA-53457;Everpoint Sticky Notes - Super Sticky 24-Pack;Office Supplies;Paper;Everpoint;$10,50;$20,49
+OFF-PA-56851;Pioneer Copy Paper - 24 lb Ream;Office Supplies;Paper;Pioneer;$9,48;$21,99
+OFF-PA-58473;Metro Supply Sticky Notes - Neon 12-Pack;Office Supplies;Paper;Metro Supply;$5,71;$13,29
+OFF-PA-60724;Pioneer Legal Pad - White Narrow 6-Pack;Office Supplies;Paper;Pioneer;$6,85;$15,49
+OFF-PA-60745;Everpoint Cardstock - 65 lb 250 ct;Office Supplies;Paper;Everpoint;$7,52;$13,99
+OFF-PA-60884;Brightline Sticky Notes - 3x3 12-Pack;Office Supplies;Paper;Brightline;$5,81;$10,99
+OFF-PA-61200;Vantage Sticky Notes - Super Sticky 24-Pack;Office Supplies;Paper;Vantage;$14,28;$25,99
+OFF-PA-64443;Vantage Composition Book - Wide Ruled;Office Supplies;Paper;Vantage;$2,24;$4,29
+OFF-PA-70988;Vantage Legal Pad - Yellow 12-Pack;Office Supplies;Paper;Vantage;$4,75;$9,79
+OFF-PA-86562;Vantage Spiral Notebook - 5-Subject;Office Supplies;Paper;Vantage;$5,10;$10,99
+OFF-PA-92933;Clearwater Composition Book - 4-Pack;Office Supplies;Paper;Clearwater;$6,03;$11,99
+OFF-PA-93295;Pinnacle Sticky Notes - Super Sticky 24-Pack;Office Supplies;Paper;Pinnacle;$11,35;$20,49
+OFF-ST-11107;Everpoint Desk Organizer - Mesh Set;Office Supplies;Storage;Everpoint;$7,39;$12,29
+OFF-ST-12878;Pioneer Rolling File Cart - Mobile Lockable;Office Supplies;Storage;Pioneer;$54,94;$116,95
+OFF-ST-27466;Clearwater Desk Organizer - Mesh Set;Office Supplies;Storage;Clearwater;$6,55;$14,49
+OFF-ST-28384;Metro Supply File Cabinet - 2-Drawer Letter;Office Supplies;Storage;Metro Supply;$69,53;$144,95
+OFF-ST-33544;Redwood Magazine File - Plastic 6-Pack;Office Supplies;Storage;Redwood;$7,76;$13,49
+OFF-ST-34741;Brightline Rolling File Cart - Mobile;Office Supplies;Storage;Brightline;$18,25;$38,49
+OFF-ST-37903;Vantage Desk Organizer - Wood Set;Office Supplies;Storage;Vantage;$15,11;$26,49
+OFF-ST-39613;Clearwater File Cabinet - 4-Drawer Legal;Office Supplies;Storage;Clearwater;$154,81;$264,99
+OFF-ST-52133;Harbor Storage Box - Heavy-Duty Lidded;Office Supplies;Storage;Harbor;$22,49;$40,49
+OFF-ST-52912;Clearwater Rolling File Cart - Mobile Lockable;Office Supplies;Storage;Clearwater;$60,08;$125,49
+OFF-ST-55578;Everpoint Rolling File Cart - Mobile Lockable;Office Supplies;Storage;Everpoint;$55,16;$104,49
+OFF-ST-57622;Pinnacle Magazine File - Plastic 6-Pack;Office Supplies;Storage;Pinnacle;$6,85;$12,99
+OFF-ST-57932;Vantage Storage Box - Heavy-Duty Lidded;Office Supplies;Storage;Vantage;$19,83;$34,99
+OFF-ST-58045;Vantage File Cabinet - 4-Drawer Legal;Office Supplies;Storage;Vantage;$170,76;$299,99
+OFF-ST-66268;Pioneer Letter Tray - 3-Tier;Office Supplies;Storage;Pioneer;$9,29;$15,49
+OFF-ST-66788;Pinnacle Storage Box - Stackable Large;Office Supplies;Storage;Pinnacle;$14,56;$23,49
+OFF-ST-67567;Redwood Letter Tray - Stackable 5-Tier;Office Supplies;Storage;Redwood;$16,95;$28,99
+OFF-ST-78010;Everpoint Storage Box - Heavy-Duty Lidded;Office Supplies;Storage;Everpoint;$24,13;$38,99
+OFF-ST-78206;Redwood Rolling File Cart - Mobile Lockable;Office Supplies;Storage;Redwood;$73,68;$121,95
+OFF-ST-82920;Clearwater Storage Box - Stackable Large;Office Supplies;Storage;Clearwater;$15,17;$27,95
+OFF-ST-84376;Pioneer Desk Organizer - Wood Set;Office Supplies;Storage;Pioneer;$10,48;$22,00
+OFF-ST-86683;Everpoint Magazine File - Plastic 6-Pack;Office Supplies;Storage;Everpoint;$5,63;$11,49
+OFF-ST-87765;Redwood Letter Tray - 2-Tier;Office Supplies;Storage;Redwood;$6,04;$12,29
+OFF-ST-88669;Harbor Desk Organizer - Mesh Set;Office Supplies;Storage;Harbor;$7,54;$15,99
+OFF-ST-92338;Everpoint Storage Box - Stackable Large;Office Supplies;Storage;Everpoint;$12,08;$24,95
+OFF-ST-98543;Pinnacle Rolling File Cart - Mobile;Office Supplies;Storage;Pinnacle;$23,45;$42,99
+OFF-SU-17515;"Metro Supply Laminator - 9"" Thermal";Office Supplies;Supplies;Metro Supply;$22,32;$43,95
+OFF-SU-20743;Everpoint Scissors - 3-Pack;Office Supplies;Supplies;Everpoint;$9,63;$19,99
+OFF-SU-28828;Redwood Tape Dispenser - Weighted;Office Supplies;Supplies;Redwood;$7,80;$13,29
+OFF-SU-33918;Redwood Stapler - Desktop;Office Supplies;Supplies;Redwood;$3,84;$8,99
+OFF-SU-36657;"Pioneer Scissors - Titanium 8""";Office Supplies;Supplies;Pioneer;$6,12;$10,99
+OFF-SU-36668;Vantage Paper Clips - Standard 1000 ct;Office Supplies;Supplies;Vantage;$1,42;$2,99
+OFF-SU-41763;Brightline Stapler - Heavy-Duty;Office Supplies;Supplies;Brightline;$8,49;$14,99
+OFF-SU-42149;"Harbor Scissors - 8"" Straight";Office Supplies;Supplies;Harbor;$3,48;$5,99
+OFF-SU-47677;Clearwater Scissors - 3-Pack;Office Supplies;Supplies;Clearwater;$5,78;$12,29
+OFF-SU-47739;Vantage Rubber Bands - Size 33 1 lb;Office Supplies;Supplies;Vantage;$7,46;$12,49
+OFF-SU-49502;Brightline Hole Punch - 3-Hole Heavy-Duty;Office Supplies;Supplies;Brightline;$22,63;$41,00
+OFF-SU-51833;"Clearwater Laminator - 13"" Thermal";Office Supplies;Supplies;Clearwater;$40,63;$77,99
+OFF-SU-52280;Everpoint Tape Dispenser - Desktop;Office Supplies;Supplies;Everpoint;$3,85;$8,29
+OFF-SU-53783;Brightline Paper Clips - Jumbo 500 ct;Office Supplies;Supplies;Brightline;$3,08;$6,99
+OFF-SU-54870;"Brightline Paper Trimmer - 15""";Office Supplies;Supplies;Brightline;$18,69;$35,00
+OFF-SU-57853;Vantage Stapler - Desktop;Office Supplies;Supplies;Vantage;$4,14;$8,49
+OFF-SU-59916;"Pinnacle Paper Trimmer - 12""";Office Supplies;Supplies;Pinnacle;$8,25;$18,99
+OFF-SU-61162;Harbor Stapler - Desktop;Office Supplies;Supplies;Harbor;$4,08;$7,99
+OFF-SU-65898;Metro Supply Staples - Heavy-Duty 1000 ct;Office Supplies;Supplies;Metro Supply;$2,94;$6,29
+OFF-SU-71842;"Redwood Laminator - 13"" Thermal";Office Supplies;Supplies;Redwood;$39,05;$90,49
+OFF-SU-80526;Everpoint Paper Clips - Standard 1000 ct;Office Supplies;Supplies;Everpoint;$2,47;$4,79
+OFF-SU-83232;Metro Supply Hole Punch - 3-Hole Heavy-Duty;Office Supplies;Supplies;Metro Supply;$15,31;$33,00
+OFF-SU-85326;Redwood Staples - Standard 5000 ct;Office Supplies;Supplies;Redwood;$2,11;$3,79
+OFF-SU-87273;Metro Supply Stapler - Full Strip;Office Supplies;Supplies;Metro Supply;$15,12;$34,00
+OFF-SU-93512;Vantage Tape Dispenser - Desktop;Office Supplies;Supplies;Vantage;$4,41;$7,79
+OFF-SU-95255;"Clearwater Paper Trimmer - 24""";Office Supplies;Supplies;Clearwater;$37,35;$65,99
+TEC-AC-11317;Quantix USB Hub - 4-Port;Technology;Accessories;Quantix;$10,43;$15,29
+TEC-AC-16284;Quantix Bluetooth Speaker - Mini;Technology;Accessories;Quantix;$18,23;$26,95
+TEC-AC-17338;Axiom Flash Drive - 32GB;Technology;Accessories;Axiom;$5,92;$8,99
+TEC-AC-18955;Orbis SD Card - 128GB;Technology;Accessories;Orbis;$12,70;$18,99
+TEC-AC-19003;Novatek Phone Case - Clear;Technology;Accessories;Novatek;$9,42;$13,49
+TEC-AC-19489;Orbis External Hard Drive - 4TB;Technology;Accessories;Orbis;$83,82;$136,00
+TEC-AC-20529;Quantix HDMI Cable - Premium 4K;Technology;Accessories;Quantix;$17,13;$27,49
+TEC-AC-20826;Orbis Keyboard - Backlit;Technology;Accessories;Orbis;$39,92;$56,95
+TEC-AC-21370;Quantix Webcam - 1080p;Technology;Accessories;Quantix;$18,90;$33,49
+TEC-AC-22624;Helix Laptop Stand - Aluminum;Technology;Accessories;Helix;$47,23;$79,99
+TEC-AC-22764;Helix USB-C Cable - 6 ft;Technology;Accessories;Helix;$7,71;$10,99
+TEC-AC-24586;Axiom Webcam - HD Privacy;Technology;Accessories;Axiom;$45,83;$63,99
+TEC-AC-25247;"Pixelon Laptop Sleeve - Neoprene 14""";Technology;Accessories;Pixelon;$30,36;$44,95
+TEC-AC-25851;Helix Headphones - Earbuds;Technology;Accessories;Helix;$43,58;$63,49
+TEC-AC-27799;Helix USB Hub - 4-Port;Technology;Accessories;Helix;$8,54;$14,79
+TEC-AC-28479;Novatek USB Hub - 7-Port;Technology;Accessories;Novatek;$27,36;$40,99
+TEC-AC-29252;Pixelon External Hard Drive - 1TB;Technology;Accessories;Pixelon;$50,83;$74,99
+TEC-AC-29487;Helix Headphones - Noise-Cancelling;Technology;Accessories;Helix;$162,96;$284,99
+TEC-AC-30125;Arclight Surge Protector - 8-Outlet;Technology;Accessories;Arclight;$16,15;$26,99
+TEC-AC-30199;Kestrel Docking Station - Thunderbolt;Technology;Accessories;Kestrel;$193,57;$329,99
+TEC-AC-30627;Helix USB-C Cable - 10 ft Braided;Technology;Accessories;Helix;$19,98;$34,95
+TEC-AC-31377;Helix Flash Drive - 32GB;Technology;Accessories;Helix;$7,65;$12,49
+TEC-AC-32361;Arclight Headphones - Over-Ear;Technology;Accessories;Arclight;$89,39;$139,00
+TEC-AC-32405;Axiom Webcam - 4K;Technology;Accessories;Axiom;$93,36;$145,99
+TEC-AC-32994;Axiom Webcam - 1080p;Technology;Accessories;Axiom;$23,33;$40,99
+TEC-AC-34280;Kestrel Power Bank - 5000mAh Slim;Technology;Accessories;Kestrel;$17,53;$24,49
+TEC-AC-35257;Quantix Mouse Pad - Large;Technology;Accessories;Quantix;$6,30;$8,99
+TEC-AC-35320;Arclight Power Bank - 20000mAh;Technology;Accessories;Arclight;$32,76;$54,99
+TEC-AC-35325;Axiom Keyboard - Mechanical;Technology;Accessories;Axiom;$67,77;$109,99
+TEC-AC-35884;Kestrel Phone Case - Clear;Technology;Accessories;Kestrel;$9,72;$16,99
+TEC-AC-39800;Axiom Keyboard - Backlit;Technology;Accessories;Axiom;$39,08;$70,99
+TEC-AC-40469;"Kestrel Laptop Sleeve - 15""";Technology;Accessories;Kestrel;$15,23;$23,99
+TEC-AC-44209;Kestrel Docking Station - Dual Display;Technology;Accessories;Kestrel;$71,20;$120,95
+TEC-AC-44735;Novatek Docking Station - Dual Display;Technology;Accessories;Novatek;$74,71;$118,95
+TEC-AC-48783;Pixelon Keyboard - Mechanical;Technology;Accessories;Pixelon;$89,52;$145,00
+TEC-AC-50198;Orbis Webcam - 1080p;Technology;Accessories;Orbis;$18,55;$32,99
+TEC-AC-52422;Quantix Bluetooth Speaker - Portable;Technology;Accessories;Quantix;$34,10;$56,49
+TEC-AC-52720;Voltra Mouse Pad - Extended;Technology;Accessories;Voltra;$16,65;$25,00
+TEC-AC-53884;Arclight SD Card - 256GB;Technology;Accessories;Arclight;$23,71;$34,95
+TEC-AC-55590;Orbis Power Bank - 5000mAh Slim;Technology;Accessories;Orbis;$20,33;$28,99
+TEC-AC-57059;Axiom SD Card - 256GB;Technology;Accessories;Axiom;$28,25;$39,49
+TEC-AC-57065;Orbis Flash Drive - 128GB;Technology;Accessories;Orbis;$17,70;$24,99
+TEC-AC-65543;Orbis Flash Drive - 32GB;Technology;Accessories;Orbis;$5,59;$8,49
+TEC-AC-65600;Novatek USB Hub - USB-C 6-in-1;Technology;Accessories;Novatek;$34,92;$48,95
+TEC-AC-68174;Voltra Webcam - 1080p;Technology;Accessories;Voltra;$25,18;$36,99
+TEC-AC-70111;Pixelon SD Card - 128GB;Technology;Accessories;Pixelon;$10,34;$16,49
+TEC-AC-73071;Arclight Phone Case - Slim;Technology;Accessories;Arclight;$7,94;$11,99
+TEC-AC-74060;Axiom External Hard Drive - 2TB;Technology;Accessories;Axiom;$75,69;$114,95
+TEC-AC-75176;Kestrel USB-C Cable - 10 ft Braided;Technology;Accessories;Kestrel;$16,32;$24,99
+TEC-AC-83440;Helix Wireless Mouse - Silent Click;Technology;Accessories;Helix;$36,04;$52,49
+TEC-AC-84527;Quantix Power Bank - 10000mAh;Technology;Accessories;Quantix;$20,47;$31,49
+TEC-AC-86764;Arclight Bluetooth Speaker - Portable;Technology;Accessories;Arclight;$40,22;$66,00
+TEC-AC-87161;Voltra External Hard Drive - 4TB;Technology;Accessories;Voltra;$91,40;$146,95
+TEC-AC-88177;"Helix Laptop Sleeve - 15""";Technology;Accessories;Helix;$17,42;$24,99
+TEC-AC-88943;Pixelon Laptop Stand - Adjustable;Technology;Accessories;Pixelon;$20,38;$30,99
+TEC-AC-92172;Kestrel SD Card - 256GB;Technology;Accessories;Kestrel;$20,62;$33,00
+TEC-AC-93014;Quantix Wireless Mouse - Compact;Technology;Accessories;Quantix;$10,39;$15,99
+TEC-AC-93372;Pixelon Headphones - Noise-Cancelling;Technology;Accessories;Pixelon;$113,16;$196,00
+TEC-AC-93593;Novatek Headphones - Wired;Technology;Accessories;Novatek;$11,98;$19,49
+TEC-AC-93895;Quantix Keyboard - Compact Wireless;Technology;Accessories;Quantix;$12,56;$19,49
+TEC-CP-10540;Orbis Fax Machine - Plain Paper;Technology;Copiers;Orbis;$122,22;$150,99
+TEC-CP-20512;Voltra Fax Machine - Plain Paper;Technology;Copiers;Voltra;$155,02;$199,99
+TEC-CP-61474;Helix Fax Machine - Laser;Technology;Copiers;Helix;$366,45;$499,99
+TEC-CP-63340;Voltra Fax Machine - Laser;Technology;Copiers;Voltra;$250,78;$319,99
+TEC-CP-63492;Arclight Copier - Mono Floor-Standing;Technology;Copiers;Arclight;$2 197,26;$2 659,99
+TEC-CP-73366;Arclight Multifunction Copier - Color 25 ppm;Technology;Copiers;Arclight;$1 725,32;$2 234,99
+TEC-CP-74247;Quantix Multifunction Copier - Color 45 ppm;Technology;Copiers;Quantix;$2 534,91;$3 499,99
+TEC-CP-83133;Kestrel Multifunction Copier - Mono 30 ppm;Technology;Copiers;Kestrel;$858,08;$1 139,99
+TEC-MO-14068;"Kestrel Monitor - 24"" FHD";Technology;Monitors;Kestrel;$170,48;$209,99
+TEC-MO-18201;Arclight Projector - Portable HD;Technology;Monitors;Arclight;$215,01;$279,99
+TEC-MO-19525;Pixelon Monitor Arm - Dual;Technology;Monitors;Pixelon;$54,75;$69,00
+TEC-MO-20133;Voltra Monitor Arm - Dual;Technology;Monitors;Voltra;$83,18;$114,49
+TEC-MO-22788;Helix Projector - Portable HD;Technology;Monitors;Helix;$218,18;$279,99
+TEC-MO-27307;"Kestrel Monitor - 27"" QHD";Technology;Monitors;Kestrel;$169,48;$219,99
+TEC-MO-32235;Arclight Monitor Arm - Dual;Technology;Monitors;Arclight;$74,82;$94,99
+TEC-MO-40665;"Pixelon Monitor - 34"" Ultrawide";Technology;Monitors;Pixelon;$544,88;$659,99
+TEC-MO-54397;Helix Monitor Arm - Single;Technology;Monitors;Helix;$36,61;$44,99
+TEC-MO-57485;"Pixelon Monitor - 32"" 4K Curved";Technology;Monitors;Pixelon;$361,73;$494,99
+TEC-MO-61015;Axiom Projector - 1080p Conference;Technology;Monitors;Axiom;$630,80;$824,99
+TEC-MO-63995;"Axiom Monitor - 24"" FHD";Technology;Monitors;Axiom;$138,61;$168,99
+TEC-MO-71816;Axiom Monitor Arm - Dual;Technology;Monitors;Axiom;$59,15;$73,95
+TEC-MO-73547;Pixelon Projector - Portable HD;Technology;Monitors;Pixelon;$174,91;$209,99
+TEC-MO-87351;"Voltra Monitor - 32"" 4K Curved";Technology;Monitors;Voltra;$426,07;$589,99
+TEC-MO-91346;Novatek Projector - Portable HD;Technology;Monitors;Novatek;$143,93;$191,95
+TEC-PH-10120;Kestrel Desk Phone - VoIP HD;Technology;Phones;Kestrel;$119,68;$150,99
+TEC-PH-12687;Quantix Desk Phone - 2-Line;Technology;Phones;Quantix;$64,55;$79,99
+TEC-PH-15801;Novatek Desk Phone - 2-Line;Technology;Phones;Novatek;$59,51;$78,99
+TEC-PH-15827;Orbis Desk Phone - 2-Line;Technology;Phones;Orbis;$61,25;$80,99
+TEC-PH-22731;Quantix Smartphone - 128GB;Technology;Phones;Quantix;$392,74;$489,99
+TEC-PH-29209;Kestrel Cordless Phone - 2-Handset;Technology;Phones;Kestrel;$38,37;$49,99
+TEC-PH-30815;Kestrel Conference Phone - USB;Technology;Phones;Kestrel;$129,57;$155,49
+TEC-PH-33506;Kestrel Conference Phone - Wireless;Technology;Phones;Kestrel;$241,47;$329,99
+TEC-PH-36223;Axiom Cordless Phone - 2-Handset;Technology;Phones;Axiom;$49,97;$65,00
+TEC-PH-39507;Orbis Wireless Headset - Stereo;Technology;Phones;Orbis;$70,88;$89,99
+TEC-PH-45404;Helix Desk Phone - Basic;Technology;Phones;Helix;$29,52;$37,49
+TEC-PH-46982;Axiom Desk Phone - Basic;Technology;Phones;Axiom;$38,94;$46,49
+TEC-PH-49959;Orbis Smartphone - 64GB;Technology;Phones;Orbis;$220,02;$264,99
+TEC-PH-50341;Quantix Conference Phone - VoIP;Technology;Phones;Quantix;$139,85;$175,99
+TEC-PH-72146;Novatek Wireless Headset - Stereo;Technology;Phones;Novatek;$69,32;$89,99
+TEC-PH-74756;Arclight Wireless Headset - Noise-Cancelling;Technology;Phones;Arclight;$156,40;$204,99
+TEC-PH-77661;Arclight Desk Phone - Basic;Technology;Phones;Arclight;$31,39;$37,49
+TEC-PH-78418;Orbis Wireless Headset - Mono;Technology;Phones;Orbis;$48,65;$58,95
+TEC-PR-14253;Orbis Toner Cartridge - Cyan;Technology;Printers;Orbis;$53,09;$72,49
+TEC-PR-14846;Voltra Label Printer - Thermal Wireless;Technology;Printers;Voltra;$209,49;$269,99
+TEC-PR-15686;Arclight Toner Cartridge - High-Yield Black;Technology;Printers;Arclight;$132,63;$176,00
+TEC-PR-15902;Pixelon Toner Cartridge - High-Yield Black;Technology;Printers;Pixelon;$87,53;$113,00
+TEC-PR-32834;Novatek Label Printer - Thermal Wireless;Technology;Printers;Novatek;$140,06;$179,95
+TEC-PR-36621;Kestrel Inkjet Printer - All-in-One;Technology;Printers;Kestrel;$46,28;$62,99
+TEC-PR-37333;Axiom Document Scanner - Sheetfed;Technology;Printers;Axiom;$192,43;$264,99
+TEC-PR-39434;Arclight Inkjet Printer - Photo;Technology;Printers;Arclight;$169,52;$219,99
+TEC-PR-43759;Helix Document Scanner - Sheetfed;Technology;Printers;Helix;$188,03;$259,99
+TEC-PR-45198;Pixelon Document Scanner - Duplex Sheetfed;Technology;Printers;Pixelon;$221,65;$309,99
+TEC-PR-45520;Arclight Inkjet Printer - Wireless All-in-One;Technology;Printers;Arclight;$111,37;$155,99
+TEC-PR-47421;Arclight Laser Printer - Color Duplex;Technology;Printers;Arclight;$413,77;$584,99
+TEC-PR-51368;Helix Toner Cartridge - Black;Technology;Printers;Helix;$44,93;$56,00
+TEC-PR-54485;Arclight Document Scanner - Duplex Sheetfed;Technology;Printers;Arclight;$341,60;$464,99
+TEC-PR-58542;Kestrel Label Printer - Desktop;Technology;Printers;Kestrel;$74,87;$96,49
+TEC-PR-61797;Quantix Laser Printer - Mono Wireless;Technology;Printers;Quantix;$348,77;$449,99
+TEC-PR-64214;Pixelon Label Printer - Desktop;Technology;Printers;Pixelon;$75,69;$95,49
+TEC-PR-84788;Novatek Toner Cartridge - High-Yield Black;Technology;Printers;Novatek;$91,17;$129,99
+TEC-PR-95010;Kestrel Label Printer - Thermal Wireless;Technology;Printers;Kestrel;$144,15;$178,99
+TEC-PR-97586;Axiom Inkjet Printer - Wireless All-in-One;Technology;Printers;Axiom;$94,09;$129,95

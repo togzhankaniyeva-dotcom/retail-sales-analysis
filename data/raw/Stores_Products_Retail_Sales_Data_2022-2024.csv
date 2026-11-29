@@ -1,0 +1,49 @@
+Store ID;Store Name;City;State;Postal Code;Region;Store Type
+ST-001;Online Store;Columbus;OH;43215;Central;Online
+ST-101;Los Angeles Mall;Los Angeles;CA;90063;West;Mall
+ST-102;Los Angeles Northgate;Los Angeles;CA;90056;West;Standard
+ST-103;San Diego Crossroads;San Diego;CA;92173;West;Standard
+ST-104;San Francisco Outlet Center;San Francisco;CA;94101;West;Outlet
+ST-105;San Jose Commons;San Jose;CA;95170;West;Standard
+ST-106;Sacramento Marketplace;Sacramento;CA;95853;West;Standard
+ST-107;Seattle Outlet Village;Seattle;WA;98191;West;Outlet
+ST-108;Seattle Galleria;Seattle;WA;98103;West;Mall
+ST-109;Portland Flagship;Portland;OR;97291;West;Flagship
+ST-110;Phoenix Park Place;Phoenix;AZ;85083;West;Standard
+ST-111;Denver Heritage Square;Denver;CO;80269;West;Standard
+ST-112;Las Vegas Outlet Village;Las Vegas;NV;89106;West;Outlet
+ST-113;Chicago Marketplace;Chicago;IL;60626;Central;Standard
+ST-114;Chicago Flagship;Chicago;IL;60625;Central;Flagship
+ST-115;Columbus Park Place;Columbus;OH;43258;Central;Standard
+ST-116;Cleveland Galleria;Cleveland;OH;44165;Central;Mall
+ST-117;Detroit Marketplace;Detroit;MI;48203;Central;Standard
+ST-118;Minneapolis Northgate;Minneapolis;MN;55412;Central;Standard
+ST-119;Milwaukee Mall;Milwaukee;WI;53218;Central;Mall
+ST-120;Indianapolis Mall;Indianapolis;IN;46259;Central;Mall
+ST-121;St. Louis Mall;St. Louis;MO;63126;Central;Mall
+ST-122;Kansas City Outlet Village;Kansas City;MO;64100;Central;Outlet
+ST-123;Cincinnati Outlet Center;Cincinnati;OH;45219;Central;Outlet
+ST-124;Houston Commons;Houston;TX;77008;South;Standard
+ST-125;Houston Mall;Houston;TX;77059;South;Mall
+ST-126;Dallas Mall;Dallas;TX;75290;South;Mall
+ST-127;Dallas Flagship;Dallas;TX;75237;South;Flagship
+ST-128;Austin Riverwalk;Austin;TX;78734;South;Standard
+ST-129;Miami Downtown;Miami;FL;33198;South;Flagship
+ST-130;Orlando Flagship;Orlando;FL;32816;South;Flagship
+ST-131;Atlanta Crossroads;Atlanta;GA;30370;South;Standard
+ST-132;Atlanta Outlet Village;Atlanta;GA;30315;South;Outlet
+ST-133;Charlotte Park Place;Charlotte;NC;28204;South;Standard
+ST-134;Nashville Heritage Square;Nashville;TN;37213;South;Standard
+ST-135;Tampa Crossroads;Tampa;FL;33649;South;Standard
+ST-136;New York Riverwalk;New York;NY;10083;East;Standard
+ST-137;New York Outlet Center;New York;NY;10038;East;Outlet
+ST-138;Brooklyn Marketplace;Brooklyn;NY;11226;East;Standard
+ST-139;Philadelphia Commons;Philadelphia;PA;19117;East;Standard
+ST-140;Philadelphia Heritage Square;Philadelphia;PA;19156;East;Standard
+ST-141;Boston Northgate;Boston;MA;2163;East;Standard
+ST-142;Pittsburgh Park Place;Pittsburgh;PA;15270;East;Standard
+ST-143;Newark Flagship;Newark;NJ;7182;East;Flagship
+ST-144;Baltimore Outlet Center;Baltimore;MD;21218;East;Outlet
+ST-145;Hartford Riverwalk;Hartford;CT;6107;East;Standard
+ST-146;Buffalo Crossroads;Buffalo;NY;14240;East;Standard
+ST-147;Providence Outlet Center;Providence;RI;2974;East;Outlet
